@@ -19,4 +19,4 @@ After several such updates it looks like file actually never changes, so script 
 <img width="929" height="291" alt="{46EDBE1A-0F5E-4AAC-B430-8AC9D97EFFEE}" src="https://github.com/user-attachments/assets/6a5b0c10-73ce-4179-bb95-2515fd8b3e8b" />
 
 # Obligatory - Use on own risk warning
-It is still 1 game asset modification by renaming it. But overall risk is almost non-existent. Players used this way to remove cursor since PC version release and nothing happened, and there even should be any checks to detect this small thing, except normal integrity check for corrupted/changed files by launcher and big updates. 
+It is still 1 game asset modification by renaming it. But overall risk is almost non-existent. Players used this way to remove cursor since PC version release and nothing happened, and there shouldn't even be any checks to detect such small and not important thing, except normal integrity check for corrupted/updated files by launcher and big updates with launcher, and it will simply redownload file and return it. 
